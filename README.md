@@ -1,8 +1,5 @@
 # Smart PDF Analyzer
 
-<img width="1225" height="690" alt="clipboard" src="https://github.com/user-attachments/assets/65940dfc-7b64-4303-a3dc-200530ef34a0" />
-
-
 **A Python web app for exploring PDF documents using classical natural language processing (NLP).**
 
 [![Open live demo](https://img.shields.io/badge/Live%20demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://smart-pdf-analyser.streamlit.app/)
@@ -19,6 +16,10 @@ Upload a text-based PDF to view document statistics, find its most relevant pass
 1. Upload a PDF with extractable English text.
 2. Choose **Statistics**, **Smart Search**, or **Key Sentences**.
 3. Explore the results and use the original page numbers to locate relevant passages.
+
+![Live Smart PDF Analyzer statistics dashboard showing two pages, 76 words, reading time and the top document keywords](https://github.com/user-attachments/assets/65940dfc-7b64-4303-a3dc-200530ef34a0)
+
+*Actual live app screenshot using a synthetic two-page PDF about renewable energy.*
 
 ## Features
 
