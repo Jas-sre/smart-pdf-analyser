@@ -3,6 +3,7 @@
 **A Python web app for exploring PDF documents using classical natural language processing (NLP).**
 
 [![Open live demo](https://img.shields.io/badge/Live%20demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://smart-pdf-analyser.streamlit.app/)
+[![Tests](https://github.com/Jas-sre/smart-pdf-analyser/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/Jas-sre/smart-pdf-analyser/actions/workflows/tests.yml)
 ![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776AB?logo=python&logoColor=white)
 [![MIT License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
@@ -81,7 +82,7 @@ Open [http://localhost:8501](http://localhost:8501) and upload a PDF. The reposi
 python -m pytest -q
 ```
 
-The existing test suite covers word normalization, keyword extraction, reading-time formatting, per-page statistics and document-level aggregation.
+The existing test suite covers word normalization, keyword extraction, reading-time formatting, per-page statistics and document-level aggregation. GitHub Actions runs these tests on Python 3.12 for code and dependency changes, including pull requests to `main`.
 
 ## Project structure
 
