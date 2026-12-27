@@ -1,5 +1,8 @@
 # Smart PDF Analyzer
 
+<img width="1225" height="690" alt="clipboard" src="https://github.com/user-attachments/assets/65940dfc-7b64-4303-a3dc-200530ef34a0" />
+
+
 **A Python web app for exploring PDF documents using classical natural language processing (NLP).**
 
 [![Open live demo](https://img.shields.io/badge/Live%20demo-Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://smart-pdf-analyser.streamlit.app/)
